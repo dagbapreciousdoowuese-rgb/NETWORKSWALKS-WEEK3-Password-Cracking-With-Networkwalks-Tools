@@ -73,6 +73,7 @@ Here are screenshots documenting the practical implementation.
 
 <img width="1021" height="127" alt="image" src="https://github.com/user-attachments/assets/b9b9049a-ea55-4442-a43c-d765f366bfad" />
 
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/4c8e3a05-0125-4121-b2b0-aba41a11b884" />
 
 
 
