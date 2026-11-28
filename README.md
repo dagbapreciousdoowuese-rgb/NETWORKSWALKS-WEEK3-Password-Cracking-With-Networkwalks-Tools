@@ -81,8 +81,7 @@ Here are screenshots documenting the practical implementation.
 
 <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/ed42ae97-4bad-4451-847b-35bc7f7e9a24" />
 
-
-
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/7913b5ca-d258-44ba-9d9c-0ee80e103e27" />
 
 
 **Project Status:** Completed.
