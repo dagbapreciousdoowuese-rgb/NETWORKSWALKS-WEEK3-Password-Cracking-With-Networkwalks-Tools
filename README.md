@@ -67,7 +67,12 @@ Through this practical, I gained hands-on experience with:
 This practical provided an opportunity to understand and demonstrate the basic process of password cracking using Networkwalks tools. It also highlighted the importance of strong passwords and the need to protect sensitive information.
 
 
-In the screenshots folder are screenshots documenting the practical implementation.
+Here are screenshots documenting the practical implementation.
+
+<img width="750" height="877" alt="image" src="https://github.com/user-attachments/assets/0b105b25-19e9-4abf-8879-1d8534b6d353" />
+
+
+
 
 **Project Status:** Completed.
 
