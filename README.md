@@ -75,8 +75,9 @@ Here are screenshots documenting the practical implementation.
 
 <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/4c8e3a05-0125-4121-b2b0-aba41a11b884" />
 
-![Uploading image.png…]()
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/62633049-bb8a-4d3e-b088-a1e50bd65c1d" />
 
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/b48e2023-f88c-4af7-9ed6-8589d1fdb58b" />
 
 
 
